@@ -76,27 +76,100 @@ Algorithms | Linear Regression, Decision Trees, Neural Networks | K-Means, PCA, 
 <p>Monitoring and Maintenance: Continuously monitoring the model’s performance over time and retraining it when necessary to maintain accuracy.</p>
 <div>
 
-ML Workflow Diagram:
 
-+-----------------+     +--------------------+     +-------------------+     +---------------------+
-|  Data Collection| ---> |  Data Preprocessing | ---> |  Feature Engineering| ---> |  Model Selection    |
-+-----------------+     +--------------------+     +-------------------+     +---------------------+
-       |                        |                           |                          |
-       V                        V                           V                          V
-  +------------+           +--------------+           +------------------+        +------------------+
-  | Model     |           | Model        |           | Model            |        | Hyperparameter   |
-  | Training  | --------> | Evaluation   | --------> | Tuning           | ------> | Tuning           |
-  +------------+           +--------------+           +------------------+        +------------------+
-                                       |                                 |
-                                       V                                 V
-                                +-------------------+          +------------------+
-                                | Model Deployment  |          | Monitoring &     |
-                                +-------------------+          | Maintenance      |
-                                                               +------------------+
-In this flow:
+1. Data Collection
+Python Libraries:
 
-Each step feeds into the next.
-It's an iterative process, and based on the results from the evaluation stage, you may loop back to earlier stages for improvements.
+pandas: For handling datasets (CSV, Excel, SQL databases).
+requests: For pulling data from APIs.
+SQLAlchemy: For connecting and interacting with SQL databases.
+Tools:
+
+Apache Kafka: For real-time data collection.
+Apache Nifi: For managing and automating data flows.
+2. Data Preprocessing
+Python Libraries:
+
+pandas: For data manipulation (cleaning, transformations).
+scikit-learn: For scaling, encoding, and preprocessing data.
+numpy: For numerical operations.
+missingno: For visualizing missing data.
+Tools:
+
+TensorFlow Data (TF.data): For handling large datasets efficiently.
+3. Feature Engineering
+Python Libraries:
+
+pandas: For feature creation.
+feature-engine: For easy feature engineering techniques.
+scikit-learn: For dimensionality reduction (e.g., PCA).
+Tools:
+
+DataRobot: For automated feature engineering.
+Featuretools: For automated feature engineering.
+4. Model Selection
+Python Libraries:
+
+scikit-learn: For traditional ML algorithms (linear regression, decision trees, etc.).
+xgboost, lightgbm: For gradient boosting models.
+tensorflow, pytorch: For deep learning models.
+Tools:
+
+AutoML Tools (e.g., H2O.ai, Google AutoML): For automated model selection.
+5. Model Training
+Python Libraries:
+
+scikit-learn: For training models (classification, regression).
+tensorflow, keras: For deep learning.
+xgboost, lightgbm: For gradient boosting models.
+Tools:
+
+Kubeflow: For end-to-end ML workflows, including training.
+MLflow: For tracking experiments, models, and versions.
+6. Model Evaluation
+Python Libraries:
+
+scikit-learn: For evaluating models with metrics like accuracy, precision, recall, etc.
+matplotlib, seaborn: For visualizing model performance (ROC curves, confusion matrices).
+Tools:
+
+MLflow: For model tracking and evaluation.
+Weights & Biases: For tracking experiments and visualizing performance.
+7. Hyperparameter Tuning
+Python Libraries:
+
+scikit-learn: For GridSearchCV or RandomizedSearchCV.
+optuna: For hyperparameter optimization.
+hyperopt: For optimization via Bayesian methods.
+Tools:
+
+Optuna: For advanced hyperparameter tuning.
+Ray Tune: For distributed hyperparameter tuning.
+8. Model Deployment
+Python Libraries:
+
+Flask or FastAPI: For building lightweight REST APIs to serve models.
+TensorFlow Serving: For serving TensorFlow models.
+TorchServe: For serving PyTorch models.
+ONNX Runtime: For deploying models across different platforms.
+Tools:
+
+AWS SageMaker: For model deployment, training, and management.
+Google AI Platform: For model deployment on Google Cloud.
+KubeFlow: For deploying models in Kubernetes environments.
+MLflow: For model management and deployment (supports multiple environments).
+9. Monitoring & Maintenance
+Python Libraries:
+
+prometheus_client: For monitoring model performance metrics in real-time.
+mlflow: For logging and tracking model performance.
+TensorBoard: For visualizing performance metrics of deep learning models.
+Tools:
+
+Evidently AI: For continuous monitoring of ML models, detecting concept drift and model degradation.
+Prometheus & Grafana: For collecting and visualizing monitoring metrics (e.g., latency, throughput, etc.).
+Seldon: For model monitoring and management in production.
+DataRobot: For model drift detection and monitoring.
 <!--EndFragment-->
 </body>
 </html>
