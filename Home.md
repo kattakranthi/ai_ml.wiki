@@ -64,7 +64,7 @@ Example | Email spam detection | Customer segmentation | AI playing chess
 Algorithms | Linear Regression, Decision Trees, Neural Networks | K-Means, PCA, Hierarchical Clustering | Q-Learning, Deep Q-Networks (DQN)
 
 <div>
-ML Workflow Steps:
+<strong><h3><p>ML Workflow Steps:</strong></h3><p>
 <p>Data Collection: Gathering raw data from various sources like databases, APIs, or files.</p>
 <p>Data Preprocessing: Cleaning and transforming data, including handling missing values, normalizing, and encoding categorical variables.</p>
 <p>Feature Engineering: Creating new features from the existing data that might be more relevant for the model.</p>
