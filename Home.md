@@ -77,7 +77,7 @@ Algorithms | Linear Regression, Decision Trees, Neural Networks | K-Means, PCA, 
 <div>
 
 
-1. Data Collection
+<h3><strong>1. Data Collection</h3></strong>
 Python Libraries:
 
 pandas: For handling datasets (CSV, Excel, SQL databases).
@@ -87,7 +87,8 @@ Tools:
 
 Apache Kafka: For real-time data collection.
 Apache Nifi: For managing and automating data flows.
-2. Data Preprocessing
+
+<h3><strong>2. Data Preprocessing</h3></strong>
 Python Libraries:
 
 pandas: For data manipulation (cleaning, transformations).
@@ -97,7 +98,8 @@ missingno: For visualizing missing data.
 Tools:
 
 TensorFlow Data (TF.data): For handling large datasets efficiently.
-3. Feature Engineering
+
+<h3><strong>3. Feature Engineering</h3></strong>
 Python Libraries:
 
 pandas: For feature creation.
@@ -107,7 +109,8 @@ Tools:
 
 DataRobot: For automated feature engineering.
 Featuretools: For automated feature engineering.
-4. Model Selection
+
+<h3><strong>4. Model Selection</h3></strong>
 Python Libraries:
 
 scikit-learn: For traditional ML algorithms (linear regression, decision trees, etc.).
@@ -116,7 +119,8 @@ tensorflow, pytorch: For deep learning models.
 Tools:
 
 AutoML Tools (e.g., H2O.ai, Google AutoML): For automated model selection.
-5. Model Training
+
+<h3><strong>5. Model Training</h3></strong>
 Python Libraries:
 
 scikit-learn: For training models (classification, regression).
@@ -126,7 +130,8 @@ Tools:
 
 Kubeflow: For end-to-end ML workflows, including training.
 MLflow: For tracking experiments, models, and versions.
-6. Model Evaluation
+
+<h3><strong>6. Model Evaluation</h3></strong>
 Python Libraries:
 
 scikit-learn: For evaluating models with metrics like accuracy, precision, recall, etc.
@@ -135,7 +140,8 @@ Tools:
 
 MLflow: For model tracking and evaluation.
 Weights & Biases: For tracking experiments and visualizing performance.
-7. Hyperparameter Tuning
+
+<h3><strong>7. Hyperparameter Tuning</h3></strong>
 Python Libraries:
 
 scikit-learn: For GridSearchCV or RandomizedSearchCV.
@@ -145,7 +151,8 @@ Tools:
 
 Optuna: For advanced hyperparameter tuning.
 Ray Tune: For distributed hyperparameter tuning.
-8. Model Deployment
+
+<h3><strong>8. Model Deployment</h3></strong>
 Python Libraries:
 
 Flask or FastAPI: For building lightweight REST APIs to serve models.
@@ -158,7 +165,8 @@ AWS SageMaker: For model deployment, training, and management.
 Google AI Platform: For model deployment on Google Cloud.
 KubeFlow: For deploying models in Kubernetes environments.
 MLflow: For model management and deployment (supports multiple environments).
-9. Monitoring & Maintenance
+
+<h3><strong>9. Monitoring & Maintenance</h3></strong>
 Python Libraries:
 
 prometheus_client: For monitoring model performance metrics in real-time.
