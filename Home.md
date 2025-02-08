@@ -63,21 +63,21 @@ Goal | Predict outcomes | Find patterns | Learn by trial & error
 Example | Email spam detection | Customer segmentation | AI playing chess
 Algorithms | Linear Regression, Decision Trees, Neural Networks | K-Means, PCA, Hierarchical Clustering | Q-Learning, Deep Q-Networks (DQN)
 
-
+<div>
 ML Workflow Steps:
-Data Collection: Gathering raw data from various sources like databases, APIs, or files.
-Data Preprocessing: Cleaning and transforming data, including handling missing values, normalizing, and encoding categorical variables.
-Feature Engineering: Creating new features from the existing data that might be more relevant for the model.
-Model Selection: Choosing the right machine learning algorithm (e.g., linear regression, decision trees, neural networks) based on the problem.
-Model Training: Training the model on the training dataset using the selected algorithm.
-Model Evaluation: Evaluating the model's performance on a test dataset using metrics like accuracy, precision, recall, etc.
-Hyperparameter Tuning: Fine-tuning the model's hyperparameters to improve performance (often using techniques like grid search or random search).
-Model Deployment: Deploying the trained model into a production environment.
-Monitoring and Maintenance: Continuously monitoring the model’s performance over time and retraining it when necessary to maintain accuracy.
+<p>Data Collection: Gathering raw data from various sources like databases, APIs, or files.</p>
+<p>Data Preprocessing: Cleaning and transforming data, including handling missing values, normalizing, and encoding categorical variables.</p>
+<p>Feature Engineering: Creating new features from the existing data that might be more relevant for the model.</p>
+<p>Model Selection: Choosing the right machine learning algorithm (e.g., linear regression, decision trees, neural networks) based on the problem.</p>
+<p>Model Training: Training the model on the training dataset using the selected algorithm.</p>
+<p>Model Evaluation: Evaluating the model's performance on a test dataset using metrics like accuracy, precision, recall, etc.</p>
+<p>Hyperparameter Tuning: Fine-tuning the model's hyperparameters to improve performance (often using techniques like grid search or random search).</p>
+<p>Model Deployment: Deploying the trained model into a production environment.</p>
+<p>Monitoring and Maintenance: Continuously monitoring the model’s performance over time and retraining it when necessary to maintain accuracy.</p>
+<div>
+
 ML Workflow Diagram:
-plaintext
-Copy
-Edit
+
 +-----------------+     +--------------------+     +-------------------+     +---------------------+
 |  Data Collection| ---> |  Data Preprocessing | ---> |  Feature Engineering| ---> |  Model Selection    |
 +-----------------+     +--------------------+     +-------------------+     +---------------------+
