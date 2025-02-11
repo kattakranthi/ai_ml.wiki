@@ -181,16 +181,16 @@ DataRobot: For model drift detection and monitoring.
 
 <html>
 <body>
-<!--StartFragment-->
+<!--StartFragment--><h2 data-start="3275" data-end="3305"><strong data-start="3278" data-end="3305">Related ML Libraries</strong></h2><p data-start="3306" data-end="3352">Here are some additional ML-related libraries:</p>
 Library | Purpose
 -- | --
+TensorFlow | Deep Learning framework by Google, alternative to PyTorch.
+XGBoost | Gradient boosting for high-performance ML models.
+LightGBM | Fast and efficient gradient boosting, especially for tabular data.
+Keras | High-level API for TensorFlow (simplifies deep learning).
+ONNX Runtime | Fast inference engine for ONNX models.
+Hugging Face Transformers | Pre-trained models for NLP, Vision, and Speech AI.
 
-
-</tbody><!--EndFragment-->
-</body>
-</html>
 <!--EndFragment-->
 </body>
 </html>
-
-``
