@@ -178,6 +178,17 @@ Evidently AI: For continuous monitoring of ML models, detecting concept drift an
 Prometheus & Grafana: For collecting and visualizing monitoring metrics (e.g., latency, throughput, etc.).
 Seldon: For model monitoring and management in production.
 DataRobot: For model drift detection and monitoring.
+
+<html>
+<body>
+<!--StartFragment-->
+Library | Purpose
+-- | --
+
+
+</tbody><!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
