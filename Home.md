@@ -182,15 +182,17 @@ DataRobot: For model drift detection and monitoring.
 <html>
 <body>
 <!--StartFragment--><h2 data-start="3275" data-end="3305"><strong data-start="3278" data-end="3305">Related ML Libraries</strong></h2><p data-start="3306" data-end="3352">Here are some additional ML-related libraries:</p>
-Library | Purpose
--- | --
-TensorFlow | Deep Learning framework by Google, alternative to PyTorch.
-XGBoost | Gradient boosting for high-performance ML models.
-LightGBM | Fast and efficient gradient boosting, especially for tabular data.
-Keras | High-level API for TensorFlow (simplifies deep learning).
-ONNX Runtime | Fast inference engine for ONNX models.
-Hugging Face Transformers | Pre-trained models for NLP, Vision, and Speech AI.
-
+<table>
+<tr>
+<td>Library </td> <td> Purpose </td>
+</tr>
+<tr><td>TensorFlow  </td> <td> Deep Learning framework by Google, alternative to PyTorch.</td>
+<tr><td>XGBoost  </td> <td> Gradient boosting for high-performance ML models.</td>
+<tr><td>LightGBM  </td> <td> Fast and efficient gradient boosting, especially for tabular data.</td>
+<tr><td>Keras  </td> <td> High-level API for TensorFlow (simplifies deep learning).</td>
+<tr><td>ONNX Runtime  </td> <td> Fast inference engine for ONNX models.</td>
+<tr><td>Hugging Face Transformers  </td> <td> Pre-trained models for NLP, Vision, and Speech AI.</td>
+</table>
 <!--EndFragment-->
 </body>
 </html>
